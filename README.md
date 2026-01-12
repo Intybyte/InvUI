@@ -1,8 +1,13 @@
-![Logo](https://i.imgur.com/bFqCsuj.png)
+# ⚠️ End of Life Notice ⚠️
 
-[![Stars](https://img.shields.io/github/stars/NichtStudioCode/InvUI?color=ffa200)](https://github.com/NichtStudioCode/InvUI/stargazers)
-![GitHub issues](https://img.shields.io/github/issues/NichtStudioCode/InvUI)
-![License](https://img.shields.io/github/license/NichtStudioCode/InvUI)
+InvUI v1 will **NOT** be updated to Minecraft 26.1.
+
+Consider migrating to InvUI v2, which is planned to have its full release coincide with the release of Minecraft 26.1:
+[InvUI v2 GitHub](https://github.com/NichtStudioCode/InvUI/tree/ver/2.x), [InvUI v2 Docs](https://docs.xenondevs.xyz/invui2)
+
+Note that InvUI v2 does **NOT** support Spigot and is **NOT** a multi-version library. If you need either functionality, consider switching to another inventory GUI library.
+
+<br><br><br><br><br><br><br><br><br><br>
 
 # InvUI
 
